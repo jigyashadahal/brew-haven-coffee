@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brew Haven Coffee</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- Back To Top Button -->
+<button id="topBtn">⬆</button>
+
+<!-- Navbar -->
+<nav class="navbar">
+
+<div class="logo">
+☕ Brew Haven
+</div>
+
+<ul class="nav-links">
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#menu">Menu</a></li>
+<li><a href="#music">Live Music</a></li>
+<li><a href="#reviews">Reviews</a></li>
+</ul>
+
+<button id="darkModeBtn">🌙</button>
+
+</nav>
+
+<!-- Hero -->
+<section id="home" class="hero">
+
+<div class="hero-content">
+
+<h1>Fresh Coffee. Warm Moments.</h1>
+
+<p>
+Premium coffee, cold drinks, desserts and live music every weekend.
+</p>
+
+<a href="#menu" class="btn">
+Explore Menu
+</a>
+
+</div>
+
+</section>
+
+<!-- Quick Actions -->
+<section class="quick-actions">
+
+<button onclick="openModal('reserveModal')">
+📅 Reserve Table
+</button>
+
+<button onclick="openModal('contactModal')">
+📞 Contact Us
+</button>
+
+<button onclick="openModal('hoursModal')">
+🕒 Opening Hours
+</button>
+
+</section>
+
+<!-- About -->
+<section id="about" class="about">
+
+<h2>About Brew Haven</h2>
+
+<p>
+At Brew Haven, we believe coffee is more than a drink.
+It's an experience. Enjoy handcrafted beverages,
+fresh desserts and relaxing music.
+</p>
+
+
+<section id="menu">
+
+<h2 class="section-title">Featured Menu</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600">
+<h3>Espresso</h3>
+<p>$4.99</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600">
+<h3>Cappuccino</h3>
+<p>$5.99</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600">
+<h3>Latte</h3>
+<p>$6.99</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=600">
+<h3>Iced Latte</h3>
+<p>$5.50</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=600">
+<h3>Vanilla Ice Cream</h3>
+<p>$3.99</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600">
+<h3>Chocolate Sundae</h3>
+<p>$5.99</p>
+</div>
+
+</div>
+
+<div style="text-align:center; margin-top:40px;">
+<a href="menu.html" class="btn">View Full Menu</a>
+</div>
+
+</section>
+
+
+<!-- Live Music -->
+<section id="music" class="music">
+
+<h2 class="section-title">🎵 Live Music Nights</h2>
+
+<div class="music-box">
+
+<h3>Every Friday & Saturday</h3>
+
+<p>
+Enjoy acoustic performances, jazz nights and local artists while sipping your favorite coffee.
+</p>
+
+<p>⏰ 7:00 PM - 10:00 PM</p>
+
+</div>
+
+</section>
+
+<!-- Reviews -->
+<section id="reviews">
+
+<h2 class="section-title">Customer Reviews</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<h3>⭐⭐⭐⭐⭐</h3>
+<p>Best coffee shop in town. Amazing atmosphere.</p>
+<h4>- Emily</h4>
+</div>
+
+<div class="card">
+<h3>⭐⭐⭐⭐⭐</h3>
+<p>Loved the Oreo Shake and live music night.</p>
+<h4>- John</h4>
+</div>
+
+<div class="card">
+<h3>⭐⭐⭐⭐⭐</h3>
+<p>Great desserts and friendly staff.</p>
+<h4>- Sarah</h4>
+</div>
+
+</div>
+
+</section>
+
+<!-- Offers -->
+<section id="offers">
+
+<h2 class="section-title">🔥 Special Offers</h2>
+
+<div class="menu-grid">
+
+<div class="card">
+<h3>☕ Buy 1 Get 1 Free</h3>
+<p>Every Monday on all Lattes.</p>
+</div>
+
+<div class="card">
+<h3>🎓 Student Discount</h3>
+<p>15% off with student ID.</p>
+</div>
+
+<div class="card">
+<h3>🍰 Dessert Combo</h3>
+<p>Free cookie with any coffee.</p>
+</div>
+
+</div>
+
+</section>
+
+<!-- Reserve Modal -->
+<div id="reserveModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal('reserveModal')">
+&times;
+</span>
+
+<h2>Reserve A Table</h2>
+
+<form id="reservationForm">
+
+<input type="text" placeholder="Your Name" required>
+
+<input type="email" placeholder="Email Address" required>
+
+<input type="date" required>
+
+<input type="time" required>
+
+<input type="number" placeholder="Guests" required>
+
+<button type="submit">
+Reserve Now
+</button>
+
+</form>
+
+</div>
+
+</div>
+
+<!-- Contact Modal -->
+<div id="contactModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal('contactModal')">
+&times;
+</span>
+
+<h2>Contact Us</h2>
+
+<p>📍 New York, USA</p>
+<p>📞 +1 123 456 7890</p>
+<p>✉ brewhaven@gmail.com</p>
+
+</div>
+
+</div>
+
+<!-- Hours Modal -->
+<div id="hoursModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close" onclick="closeModal('hoursModal')">
+&times;
+</span>
+
+<h2>Opening Hours</h2>
+
+<p>Monday - Friday : 7:00 AM - 10:00 PM</p>
+
+<p>Saturday : 8:00 AM - 11:00 PM</p>
+
+<p>Sunday : 8:00 AM - 9:00 PM</p>
+
+</div>
+
+</div>
+
+<!-- Footer -->
+<footer>
+
+<h3>☕ Brew Haven Coffee</h3>
+
+<p>
+Fresh Coffee • Cold Drinks • Desserts • Live Music
+</p>
+
+<p>
+© 2026 All Rights Reserved
+</p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
